@@ -62,6 +62,9 @@ firmware. Sources and credits are linked throughout.
 
 ## License
 
-Documentation and scripts: MIT. Firmware and vendor binaries are **not**
-redistributed here — they come from your own ASUS Windows driver package or
-Qualcomm's public downloads (see the relevant sections).
+The documentation and findings in this repository are released into the
+**public domain** (Unlicense). See [LICENSE](LICENSE) for the full text.
+
+Credited third-party work, the FastRPC patches under `patches/`, and any
+firmware/vendor binaries referenced are **not** covered by this dedication —
+they remain under their own licenses (see the scope note in LICENSE).
